@@ -165,14 +165,14 @@ function reset() {
 
 // Add event listeners to the tiles to move when selected
 for(let i = 0; i < tiles.length; i++) {
-    tiles[i].addEventListener("mouseup", function (e) { 
+    tiles[i].addEventListener("click", function (e) { 
         tileSelected(e)
     });
 }
 
 // Add event listener to the shuffle button
 document.getElementById("shuffle-board").addEventListener("click", shuffle);
-document.getElementById("show-finished").addEventListener("click", reset);
+document.getElementById("finished-puzzle").addEventListener("click", reset);
 
 // Shuffle the board
 shuffle();

@@ -11,12 +11,21 @@ body {
     pointer-events: none;
 }
 
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 .menu-item {
-    float:right;
     margin-top:36px;
     margin-right:36px;
 }
 
+.menu-buttons {
+    display: flex;
+    justify-content: end;
+}
 
 .title {
     display:inline-block;
@@ -48,5 +57,9 @@ body {
 }
 
 .menu-item:hover {
+    color: #ff0000;
+}
+
+.menu-item:focus {
     color: #ff0000;
 }
